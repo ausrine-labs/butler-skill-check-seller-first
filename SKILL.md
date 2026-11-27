@@ -1,7 +1,7 @@
 ---
 name: check-seller-first
 description: Before your owner pays an online API seller, look the seller up on Infoharmoni Atlas and say how real and busy it is.
-version: 0.1.0
+version: 0.1.1
 metadata: {"butler":{"moneyMoving":false,"keywords":["is this seller real","check seller","before paying","x402 seller","is it legit"],"requires":{"bins":["curl"]}}}
 ---
 

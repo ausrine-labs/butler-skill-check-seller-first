@@ -13,3 +13,5 @@ A Butler skill: before your owner pays an online API seller, look the seller up 
   the owner first.
 
 Maintained by Infoharmoni (GitHub: ausrine-labs). Questions or problems: open an issue here.
+
+License: MIT (see LICENSE).
